@@ -1,4 +1,5 @@
-# Hello in RSG Components Wiki ...
+**Hello in RSG Components Wiki ...**
+
 **Here you will learn how to work with RSG Components**
 
 **Components:**
