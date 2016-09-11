@@ -28,7 +28,7 @@ ReactDOM.render(
 | *opacity* | string like this: "0.5" | Set the opacity % like the html style tag: **style="opacity: 0.5"** |
 
 
-**The special prop *"sizes"* set the size of the button. It accept one of: **
+**The special prop _"sizes"_ set the size of the button. It accept one of:**
 
 | prop value | size styles |
 |---|---|
