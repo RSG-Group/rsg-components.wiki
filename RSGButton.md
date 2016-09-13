@@ -63,5 +63,5 @@ __RESULT:__ <br>
 ![xxl button](https://github.com/Devs123/rsg-components/blob/master/images/xxl_button.png)
 
 ```
-padding: 5px 4px; font-size: 16px
+padding: 12px 14px; font-size: 25px
 ```
