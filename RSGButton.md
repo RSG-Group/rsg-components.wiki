@@ -37,3 +37,31 @@ ReactDOM.render(
 | xl | *padding: 9px 11px; font-size: 20px* |
 | xxl | *padding: 12px 14px; font-size: 25px* |
 | default (without) | *padding: 5px 4px; font-size: 16px* |
+
+### Examples: ###
+
+* The props __"sizes"__ :
+```
+import React            from 'react';
+import ReactDOM         from 'react-dom';
+import { RSGButton }    from 'rsg-components';
+
+class MainComponent extends React.Component {
+  render(){
+    return(
+      <div>
+        <RSGButton sizes={`xxl`}>BUTTON</RSGButton>
+      </div>
+    )
+  }
+}
+
+var app = document.getElementById('app');
+ReactDOM.render(<MainComponent />, app);
+```
+__RESULT:__ <br>
+![xxl button](https://github.com/Devs123/rsg-components/blob/master/images/xxl_button.png)
+
+```
+padding: 5px 4px; font-size: 16px
+```
