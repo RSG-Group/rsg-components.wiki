@@ -21,5 +21,5 @@ export class MainComponent extends React.Component {
 var app = document.getElementById('app');
 ReactDOM.render(<MainComponent />, app);
 ```
-__RESULT:__
+__RESULT:__ <br>
 ![RSGBox](https://github.com/Devs123/rsg-components/blob/master/images/RSGBox.png)
