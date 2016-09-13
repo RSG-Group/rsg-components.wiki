@@ -1,6 +1,6 @@
 **<RSGButton>BUTTON</RSGButton>** component by default (without props) look like this:
 
-
+![Sorry, this isn't RSGButton ](https://github.com/Devs123/rsg-components/blob/master/images/default_button_example.png)
 
 with just 
 ```
