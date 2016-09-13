@@ -49,3 +49,5 @@ __You can set the width with "width" prop ... by default it's 95%__
 | margin-left | 15px |
 | background | rgb(230, 230, 230) |
 | vertical-align | middle |
+
+### WARNING: YOU CAN'T SET STYLE PROP ... <br> if you want to set more styles you must use CSS ###
