@@ -6,7 +6,7 @@ __RSGBox__ is something like this ``` md ``` code box: <br>
 ```
 import React                from 'react';
 import ReactDOM             from 'react-dom';
-import {RSGBox}  from 'rsg-components';
+import { RSGBox }           from 'rsg-components';
 
 export class MainComponent extends React.Component {
   render(){
