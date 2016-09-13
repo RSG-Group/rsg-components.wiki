@@ -65,3 +65,7 @@ __RESULT:__ <br>
 ```
 padding: 12px 14px; font-size: 25px
 ```
+
+<blockquote class='anything-box'>
+<p>The RSGButton support all standard React.js button's props</p>
+</blockquote>
