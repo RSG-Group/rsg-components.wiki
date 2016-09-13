@@ -51,3 +51,6 @@ __You can set the width with "width" prop ... by default it's 95%__
 | vertical-align | middle |
 
 ### WARNING: YOU CAN'T SET STYLE PROP ... <br> if you want to set more styles you must use CSS ###
+***
+#### RSGBox use rgb for colors ####
+![RGB](https://github.com/Devs123/rsg-components/blob/master/images/W3S_rgb.png)
