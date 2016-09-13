@@ -1,6 +1,6 @@
 **<RSGButton>BUTTON</RSGButton>** component by default (without props) look like this:
 
-![button1.png](https://bitbucket.org/repo/rLrj8y/images/1308488905-button1.png)
+
 
 with just 
 ```
