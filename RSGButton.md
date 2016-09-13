@@ -69,3 +69,26 @@ padding: 12px 14px; font-size: 25px
 <blockquote class='anything-box'>
 <p>The RSGButton support all standard React.js button's props</p>
 </blockquote>
+
+* background:
+```
+import React            from 'react';
+import ReactDOM         from 'react-dom';
+import { RSGButton }    from 'rsg-components';
+
+export class MainComponent extends React.Component {
+  render(){
+    return(
+      <div>
+        <RSGButton background={`red`}>BUTTON</RSGButton>
+      </div>
+    )
+  }
+}
+
+var app = document.getElementById('app');
+ReactDOM.render(<MainComponent />, app);
+```
+
+__RESULT:__<br>
+![background example](https://github.com/Devs123/rsg-components/blob/master/images/background_red_example.png)
