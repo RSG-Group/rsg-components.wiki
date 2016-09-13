@@ -4,7 +4,8 @@
 
 **Components:**
 
-1. [RSGButton](RSGButton)
+1. [RSGButton](https://github.com/Devs123/rsg-components/wiki/RSGButton)
+2. [RSGBox](https://github.com/Devs123/rsg-components/wiki/RSGBox)
 
 ___
 Good Luck !
