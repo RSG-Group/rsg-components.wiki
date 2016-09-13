@@ -23,3 +23,29 @@ ReactDOM.render(<MainComponent />, app);
 ```
 __RESULT:__ <br>
 ![RSGBox](https://github.com/Devs123/rsg-components/blob/master/images/RSGBox.png)
+
+__You can set the width with "width" prop ... by default it's 95%__
+
+### Props: ###
+
+| Prop | Value Type | Value example |
+|---|---|---|
+| width | string | "100px" |
+| color | string | "red" |
+| opacity | string | "0.5" |
+
+### Default styles: ###
+
+| Style | Value |
+|---|---|---|
+| width | 95% |
+| height | 20px |
+| color | rgb(10, 10, 10) |
+| background | rgb(230, 230, 230) |
+| font-family | Verdana, Geneva, sans-serif |
+| - | - |
+| __text:__ | __text:__ |
+| - | - |
+| margin-left | 15px |
+| background | rgb(230, 230, 230) |
+| vertical-align | middle |
