@@ -1,5 +1,9 @@
-`RSGTransition` is "style" function. With it you can set transition of every element.
-
+`RSGTransition` is "style" function. With it you can set transition of every element. <br>
+You must import the function from `rsg-components`;
+```
+import { RSGButton, RSGTransition } from 'rsg-components';
+```
+*Syntax:*
 ```
 RSGTransition(style, time, type)
 ```
