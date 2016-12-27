@@ -13,3 +13,12 @@ import { RSGProgressBar }   from 'rsg-components';
 ```
 <RSGProgressBar your props; id={string} progressCount={number} other custom props>Children</RSGProgressBar>
 ```
+__Custom props__ 
+
+| Prop | Value Type | Value example |
+|---|---|---|
+| progressCount | number | 50 |
+| anim | boolean | true/false |
+| checkered | string/boolean | true/false/"animated" |
+
+> RSGProgressBar always MUST have got id
