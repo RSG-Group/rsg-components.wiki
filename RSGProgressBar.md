@@ -70,6 +70,10 @@ export class MainComponent extends React.Component {
 var app = document.getElementById('app');
 ReactDOM.render(<MainComponent />, app);
 ```
+*Result:* (like this) https://jsfiddle.net/8ajbyLtk/1/show/ <br>
+> In the link there is demo with __NO__ *EcmaScript2015* just plain __JS__ and __CSS__
+
+*Syntax:*
 ```
 anim(txt1, txt2, progressCount, speed, selector)
 ```
