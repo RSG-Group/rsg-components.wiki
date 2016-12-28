@@ -8,7 +8,8 @@
 2. [RSGBox](https://github.com/Devs123/rsg-components/wiki/RSGBox)
 3. [RSGLabel](https://github.com/Devs123/rsg-components/wiki/RSGLabel)
 4. [RSGFormBasic](https://github.com/Devs123/rsg-components/wiki/RSGFormBasic)
-4. [RSGTransition](https://github.com/Devs123/rsg-components/wiki/RSGTransition)
+5. [RSGTransition](https://github.com/Devs123/rsg-components/wiki/RSGTransition)
+6. [RSGProgressBar](https://github.com/Devs123/rsg-components/wiki/RSGProgressBar)
 
 ___
 Good Luck !
