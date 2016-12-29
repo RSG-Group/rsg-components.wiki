@@ -61,7 +61,7 @@ export class MainComponent extends React.Component {
   render(){
     return(
       <div>
-        <RSGProgressBar id={`PB2`} anim={true}></RSGProgressBar>
+        <RSGProgressBar id={`ProgressBar2`} anim={true}></RSGProgressBar>
       </div>
     )
   }
