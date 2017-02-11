@@ -6,7 +6,7 @@ with just
 ```
 // You must: import React       from 'react'
 // You must: import ReactDom    from 'react-dom'
-// You must: import {RSGButton} from 'RSG-Components'
+// You must: import {RSGButton} from 'rsg-components'
 
 var app = document.querySelector('#app');
 ReactDOM.render(
