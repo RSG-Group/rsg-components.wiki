@@ -21,8 +21,24 @@ _Syntax:_
 ## Whats inside ```RSGCheckbox```?
 This is ```HTML``` code inside ```RSGCheckbox```:
 ```
+<link rel="stylesheet" type="text/css" href="path_to_file">
 <label class="switch">
   <input type="checkbox" />
   <span></span>
 </label>
 ```
+Here the _class switch_ is **very importnant!!!**<br>
+_... And now **YOU CAN USE** something like ```RSGCheckbox``` **DIRECT IN YOUR HTML** document!... **HOW?!?**_
+<br> Your HTML: <br>
+```
+...
+<link rel="stylesheet" type="text/css" href="path_to_file">
+<label class="switch">
+  <input type="checkbox" />
+  <span></span>
+</label>
+...
+```
+Now replace ```path_to_file``` with path to downloaded css file: https://goo.gl/t7m9SM
+
+**You are ready!**
