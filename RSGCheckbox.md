@@ -19,6 +19,7 @@ _Syntax:_
 <RSGCheckbox />
 ```
 ## Whats inside ```RSGCheckbox```?
+### HTML
 This is ```HTML``` code inside ```RSGCheckbox```:
 ```
 <link rel="stylesheet" type="text/css" href="path_to_file">
@@ -28,6 +29,13 @@ This is ```HTML``` code inside ```RSGCheckbox```:
 </label>
 ```
 Here the _class switch_ is **very importnant!!!**<br>
+### CSS
+CSS here: https://goo.gl/t7m9SM
+
+View ```RSGCheckbox.js``` file (with React.js) **here:** https://github.com/Devs123/rsg-components/blob/master/lib/RSGCheckbox.js<br>
+
+***
+
 _... And now **YOU CAN USE** something like ```RSGCheckbox``` **DIRECT IN YOUR HTML** document!... **HOW?!?**_
 <br> Your HTML: <br>
 ```
