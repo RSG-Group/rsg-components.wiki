@@ -10,6 +10,7 @@
 4. [RSGFormBasic](https://github.com/Devs123/rsg-components/wiki/RSGFormBasic)
 5. [RSGTransition](https://github.com/Devs123/rsg-components/wiki/RSGTransition)
 6. [RSGProgressBar](https://github.com/Devs123/rsg-components/wiki/RSGProgressBar)
+7. [RSGCheckbox](https://github.com/Devs123/rsg-components/wiki/RSGCheckbox)
 
 ___
 Good Luck !
