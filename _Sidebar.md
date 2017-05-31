@@ -1,1 +1,3 @@
-npm install rsg-components 
+npm install rsg-components --save
+**or**
+yarn add rsg-components
