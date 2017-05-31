@@ -39,7 +39,6 @@ __RESULT:__ <br>
 | Style | Value |
 |---|---|
 | width | 95% |
-| height | 20px |
 | color | rgb(10, 10, 10) |
 | background | rgb(230, 230, 230) |
 | font-family | Verdana, Geneva, sans-serif |
