@@ -1,4 +1,4 @@
-**Hello in RSG Components Wiki ...**
+**Hello! Welcome to the RSG Components Wiki...**
 
 **Here you will learn how to work with RSG Components**
 
@@ -13,4 +13,4 @@
 7. [RSGCheckbox](https://github.com/Devs123/rsg-components/wiki/RSGCheckbox)
 
 ___
-Good Luck !
+Enjoy!
