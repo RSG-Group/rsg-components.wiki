@@ -34,7 +34,7 @@ __RESULT:__ <br>
 | height | string | "100em" |
 | style | object | { width: "95px" } |
 
-### Default styles (editable by passing them as values in an object passed to the styles prop): ###
+### Default styles (editable by passing them as values in an object passed to the styles prop (except width and color)): ###
 
 | Style | Value |
 |---|---|
