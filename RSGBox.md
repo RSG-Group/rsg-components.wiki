@@ -32,6 +32,7 @@ __RESULT:__ <br>
 | color | string | "red" |
 | opacity | string | "0.5" |
 | height | string | "100em" |
+| style | object | { width: "95px" } |
 
 ### Default styles (editable by passing them as values in an object passed to the styles prop): ###
 
