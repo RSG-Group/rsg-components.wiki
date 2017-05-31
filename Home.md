@@ -1,4 +1,4 @@
-**Hello! Welcome to the RSG Components Wiki...**
+**Hello! Welcome to the RSG Components wiki.**
 
 **Components:**
 
