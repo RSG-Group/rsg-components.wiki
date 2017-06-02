@@ -1,12 +1,12 @@
-**<RSGButton>BUTTON</RSGButton>** component by default (without props) look like this:
+This component, by default, looks like this:
 
 ![Sorry, this isn't RSGButton ](https://github.com/Devs123/rsg-components/blob/master/images/default_button_example.png)
 
-with just 
+which can be achieved with the following code:
 ```
-// You must: import React       from 'react'
-// You must: import ReactDom    from 'react-dom'
-// You must: import {RSGButton} from 'rsg-components'
+import React from 'react'
+import ReactDOM from 'react-dom'
+import {RSGButton} from 'rsg-components'
 
 var app = document.querySelector('#app');
 ReactDOM.render(
@@ -17,10 +17,14 @@ ReactDOM.render(
 
 ***
 ## Props: ##
+<blockquote class='anything-box'>
+<p>NOTE: The RSGButton supports all standard props React buttons accept.</p>
+</blockquote>
+
 
 | Props | Type | Description |
 |---|---|---|
-| standard props | standard | all standard React.js props for button: [http://goo.gl/SSrsHn](http://goo.gl/SSrsHn) |
+| standard props | standard | all standard React props for a button: [http://goo.gl/SSrsHn](http://goo.gl/SSrsHn) |
 | *background* | string like this: "red" | Set the background like the html style tag: **style="background: red"** |
 | *color* | string like this: "blue" | Set the color like the html style tag: **style="color: blue"** |
 | *fontSize* | string like this: "10px" | Set the fontSize like the html style tag: **style="font-size: 10px"** |
@@ -28,7 +32,7 @@ ReactDOM.render(
 | *opacity* | string like this: "0.5" | Set the opacity % like the html style tag: **style="opacity: 0.5"** |
 
 
-**The special prop _"sizes"_ set the size of the button. It accept one of:**
+**The special prop _"sizes"_ sets the size of the button. It accepts one of the following:**
 
 | prop value | size styles |
 |---|---|
@@ -40,7 +44,7 @@ ReactDOM.render(
 
 ### Examples: ###
 
-* The props __"sizes"__ :
+The __"sizes"__ prop:
 ```
 import React            from 'react';
 import ReactDOM         from 'react-dom';
@@ -59,18 +63,11 @@ class MainComponent extends React.Component {
 var app = document.getElementById('app');
 ReactDOM.render(<MainComponent />, app);
 ```
-__RESULT:__ <br>
+__RESULT:__
+
 ![xxl button](https://github.com/Devs123/rsg-components/blob/master/images/xxl_button.png)
 
-```
-padding: 12px 14px; font-size: 25px
-```
-
-<blockquote class='anything-box'>
-<p>The RSGButton support all standard React.js button's props</p>
-</blockquote>
-
-* background:
+The __background__ prop:
 ```
 import React            from 'react';
 import ReactDOM         from 'react-dom';
@@ -90,5 +87,6 @@ var app = document.getElementById('app');
 ReactDOM.render(<MainComponent />, app);
 ```
 
-__RESULT:__<br>
+  __RESULT:__
+
 ![background example](https://github.com/Devs123/rsg-components/blob/master/images/background_red_example.png)
