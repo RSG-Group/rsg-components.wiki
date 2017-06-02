@@ -1,15 +1,15 @@
-You must ``` import ``` ``` RSGFormBasic ``` from _rsg-components_ <br>
+You must import ``` RSGFormBasic ``` from _rsg-components_ <br>
 ```
 import { RSGFormBasic }   from 'rsg-components';
 ```
 ***
-Default RSGFormBasic:
+Default look of RSGFormBasic:
 
 > This example is an image:
 
 ![https://github.com/Devs123/rsg-components/blob/master/images/RSGFormDefault.png](https://github.com/Devs123/rsg-components/blob/master/images/RSGFormDefault.png)
 
-_With just: `<RSGFormBasic></RSGFormBasic>`. View:_
+_With just: `<RSGFormBasic></RSGFormBasic>`. Example:_
 
 ```
 import React                  from 'react';
