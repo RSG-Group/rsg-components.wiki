@@ -41,7 +41,7 @@ ReactDOM.render(<MainComponent />, app);
 | color | string | color={"red"} |
 | opacity | string | opacity={"0.5"} |
 | labelType | string | labelType={"de"} |
-You can use a style tag to add other styles.
+You can use a style prop to add other styles.
 
 **labelTypes**
 
