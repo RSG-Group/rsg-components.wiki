@@ -2,7 +2,7 @@
 #### image URL [https://raw.githubusercontent.com/Devs123/rsg-components/master/images/RSGLabel.png](https://raw.githubusercontent.com/Devs123/rsg-components/master/images/RSGLabel.png) ####
 
 ***
-You must ``` import ``` ``` RSGLabel ``` from __rsg-components__ 
+You must import ``` RSGLabel ``` from __rsg-components__ 
 ```
 import { RSGLabel }   from 'rsg-components';
 ```
@@ -52,7 +52,7 @@ ReactDOM.render(<MainComponent />, app);
 | w | rgb(255, 150, 25) | warning |
 | d | rgb(220, 75, 75) | danger |
 
-## Styles of RSGLabel: ##
+## RSGLabel's styles: ##
 | style name | value | note |
 |---|---|---|
 | color | rgb(10, 10, 10) | - |
