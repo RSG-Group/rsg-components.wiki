@@ -1,52 +1,29 @@
-## ```RSGCheckbox```
-```RSGCheckbox``` is Component from ```rsg-components``` released in ```v2.0.13```
+```RSGCheckbox``` is a Component released in version ```2.0.13```
+<br> Preview:
 <br> ![RSGCheckbox](https://raw.githubusercontent.com/Devs123/rsg-components/master/images/Checkboxes.png) <br>
-View RSGCheckbox without ```rsg-components```: http://codepen.io/radicho/pen/jBJjPb <br>
-More info: https://goo.gl/RjIDf0
+
 ## Usage
-You must import the component in your javascript file...
+You have to use the following code:
 ```
-import { RSGCheckbox } from 'rsg-components';
-```
-And you must import css file in your HTML...
-```
-<link rel="stylesheet" type="text/css" href="path_to_file">
-```
-The default path is ```node_modules/rsg-components/src/checkbox/checkbox.min.css``` but you can download file in another folder (_path_)... <br> Gist here: https://goo.gl/t7m9SM
+import React            from 'react';
+import ReactDOM         from 'react-dom';
+import { RSGCheckbox }  from 'rsg-components';
 
-_Syntax:_
-```
-<RSGCheckbox />
-```
-## Whats inside ```RSGCheckbox```?
-### HTML
-This is ```HTML``` code inside ```RSGCheckbox```:
-```
-<link rel="stylesheet" type="text/css" href="path_to_file">
-<label class="switch">
-  <input type="checkbox" />
-  <span></span>
-</label>
-```
-Here the _class switch_ is **very importnant!!!**<br>
-### CSS
-CSS here: https://goo.gl/t7m9SM
+class MainComponent extends React.Component {
+  render(){
+    return(
+      <div>
+        <RSGCheckbox/>
+      </div>
+    )
+  }
+}
 
-View ```RSGCheckbox.js``` file (with React.js) **here:** https://github.com/Devs123/rsg-components/blob/master/lib/RSGCheckbox.js<br>
+var app = document.getElementById('app');
+ReactDOM.render(<MainComponent />, app);
+
+```
 
 ***
 
-_... And now **YOU CAN USE** something like ```RSGCheckbox``` **DIRECT IN YOUR HTML** document!... **HOW?!?**_
-<br> Your HTML: <br>
-```
-...
-<link rel="stylesheet" type="text/css" href="path_to_file">
-<label class="switch">
-  <input type="checkbox" />
-  <span></span>
-</label>
-...
-```
-Now replace ```path_to_file``` with path to downloaded css file: https://goo.gl/t7m9SM
-
-**You are ready!**
+We worked hard to build styles of ```RSGCheckbox``` - [more information here](https://medium.com/@radicho/customized-checkboxes-9190f969b681).
