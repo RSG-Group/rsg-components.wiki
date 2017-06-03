@@ -34,3 +34,5 @@ More info [here](http://goo.gl/SSrsHn).
 
 We worked hard to build styles of ```RSGCheckbox```.
 Every developer can read small tutorial and learn how to build his own checkbox styles - [more information here](https://medium.com/@radicho/customized-checkboxes-9190f969b681).
+
+View [codepen](http://codepen.io) source [here](https://codepen.io/radicho/pen/jBJjPb).
