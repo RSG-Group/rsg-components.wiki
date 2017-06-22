@@ -1,4 +1,4 @@
-`RSGCheckbox` is a relatively newer component introduced in 2.0.13.
+`RSGCheckbox` is a relatively newer component introduced in 2.0.13
 <br> Preview:
 <br> ![RSGCheckbox](https://raw.githubusercontent.com/Devs123/rsg-components/master/images/Checkboxes.png) <br>
 
