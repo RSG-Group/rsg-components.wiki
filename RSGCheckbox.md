@@ -1,13 +1,13 @@
-```RSGCheckbox``` is a Component released in version ```2.0.13```
-<br> _Preview:_
+`RSGCheckbox` is a relatively newer component introduced in 2.0.13.
+<br> Preview:
 <br> ![RSGCheckbox](https://raw.githubusercontent.com/Devs123/rsg-components/master/images/Checkboxes.png) <br>
 
 ## Usage
 You have to use the following code:
 ```
-import React            from 'react';
-import ReactDOM         from 'react-dom';
-import { RSGCheckbox }  from 'rsg-components';
+import React from 'react';
+import ReactDOM from 'react-dom';
+import { RSGCheckbox } from 'rsg-components';
 
 class MainComponent extends React.Component {
   render(){
@@ -23,16 +23,16 @@ var app = document.getElementById('app');
 ReactDOM.render(<MainComponent />, app);
 
 ```
- > Input (RSGCheckbox) is a void element tag and must neither have children!
+ > RSGCheckbox is a void element tag and must not have children!
 
 # Props
- > The RSGCheckbox supports all standard props React inputs accept.
+ > The RSGCheckbox can be passed all standard props React inputs accept (although not all of them will be functional). More info [here](http://goo.gl/SSrsHn).
 
-More info [here](http://goo.gl/SSrsHn).
+Therefore, it only SUPPORTS usage of the `style`, `checked` and `onChange` props. Use of other props is strictly unsupported (though all of them which do not manipulate the element should work).
 
 ***
 
-We worked hard to build styles of ```RSGCheckbox```.
-Every developer can read small tutorial and learn how to build his own checkbox styles - [more information here](https://medium.com/@radicho/customized-checkboxes-9190f969b681).
+`RSGCheckbox` was worked very hard upon to be made as elegant as possible, much more than the other components.  
+Every developer can read a small tutorial and learn how to build his own checkbox styles - [more information here](https://medium.com/@radicho/customized-checkboxes-9190f969b681) (written by @Radi123).
 
 View [codepen](http://codepen.io) source [here](https://codepen.io/radicho/pen/jBJjPb).
