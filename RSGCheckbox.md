@@ -26,9 +26,10 @@ ReactDOM.render(<MainComponent />, app);
  > RSGCheckbox is a void element tag and must not have children!
 
 # Props
- > The RSGCheckbox can be passed all standard props React inputs accept (although not all of them will be functional). More info [here](http://goo.gl/SSrsHn).
+RSGCheckbox provides only one prop unique to itself named `large`, which has to be either `true` or `false`.
+ > The RSGCheckbox can also be passed all standard props React inputs accept (although not all of them will be functional). More info [here](http://goo.gl/SSrsHn).
 
-Therefore, it only SUPPORTS usage of the `style`, `checked` and `onChange` props. Use of other props is strictly unsupported (though all of them which do not manipulate the element should work).
+It only SUPPORTS usage of the `style`, `checked` and `onChange` props which React inputs accept. Use of other props is strictly unsupported (though all of them which do not manipulate the element should work).
 
 ***
 
