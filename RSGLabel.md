@@ -1,13 +1,6 @@
 ![RSGLabel](https://raw.githubusercontent.com/Devs123/rsg-components/master/images/RSGLabel.png)
-#### image URL [https://raw.githubusercontent.com/Devs123/rsg-components/master/images/RSGLabel.png](https://raw.githubusercontent.com/Devs123/rsg-components/master/images/RSGLabel.png) ####
 
-***
-You must import ``` RSGLabel ``` from __rsg-components__ 
-```
-import { RSGLabel }   from 'rsg-components';
-```
-
-The code of the example in [image](https://raw.githubusercontent.com/Devs123/rsg-components/master/images/RSGLabel.png):
+The raw code used to generate image:
 ```
 import React                  from 'react';
 import ReactDOM               from 'react-dom';
@@ -35,15 +28,16 @@ ReactDOM.render(<MainComponent />, app);
 
 ## Props: ##
 
-| prop name | type | small example |
+| Props | Input type | Example |
 |---|---|---|
-| standard props | - | props like this: **style**, **onClick** and other: [http://goo.gl/SSrsHn](http://goo.gl/SSrsHn) |
-| color | string | color={"red"} |
-| opacity | string | opacity={"0.5"} |
-| labelType | string | labelType={"de"} |
+| standard props | - | [Props React will accept like **style**, **onClick**, etc.](http://goo.gl/SSrsHn) |
+| color | string | `color={"red"}` |
+| opacity | string | `opacity={"0.5"}` |
+| labelType | string | `labelType={"de"}` |
+
 You can use a style prop to add other styles.
 
-**labelTypes**
+### labelTypes
 
 | labelType value | background | type |
 |---|---|---|
