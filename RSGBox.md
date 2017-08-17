@@ -43,7 +43,6 @@ __RESULT:__ <br>
 | background | rgb(230, 230, 230) |
 | font-family | Verdana, Geneva, sans-serif |
 | margin-left | 15px |
-| background | rgb(230, 230, 230) |
 | vertical-align | middle |
 
 ***
