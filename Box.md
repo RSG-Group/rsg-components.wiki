@@ -24,6 +24,8 @@ ReactDOM.render(<MainComponent />, app);
 __RESULT:__ <br>
 ![RSGBox](https://github.com/Devs123/rsg-components/blob/master/images/RSGBox.png)
 
+> In version `3.0.0-beta.1` and later `RSG` is [removed](https://github.com/RSG-Group/rsg-components/pull/14) from the components so you have to use only `Box` instead of `RSGBox`
+
 ### Props: ###
 
 | Prop | Value Type | Value example |
