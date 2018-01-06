@@ -24,4 +24,9 @@ render(<Clock />, document.getElementById("root"));
 | standard props | not specified |  | all standard React props for a *div or span: [http://goo.gl/SSrsHn](http://goo.gl/SSrsHn) |
 | *size* | number (_positive number bigger than 20_) | 200 | Change the SVG sizes and proportions |
 
-> *The main SVG is placed in a div but if you set too small size, the clock won't be displayed as SVG, that's why standard props are for div **_OR_** span:
+> *The main SVG is placed in a div but if you set too small size, the clock won't be displayed as SVG, that's why standard props are for div **_OR_** span.
+
+### The prop `size`:
+If the prop's value is between 20 and 95 the clock is show as text with font size: `size / 2.5` - [Source](https://github.com/RSG-Group/rsg-components/blob/master/src/Clock.js#L71)
+
+If the value of `size` is bigger than 95 it's shown as SVG. [View how the sizes are calculated](https://github.com/RSG-Group/rsg-components/blob/master/src/Clock.js#L84)
