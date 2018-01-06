@@ -1,1 +1,2 @@
-Clock
+The Clock component brings the time to your [ReactJS](https://reactjs.org/) app using [SVG](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics). <br />
+It's [supported](https://caniuse.com/#feat=svg) by all newer browsers.
