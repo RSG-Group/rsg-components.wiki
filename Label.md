@@ -26,6 +26,8 @@ var app = document.getElementById('app');
 ReactDOM.render(<MainComponent />, app);
 ```
 
+ > In version `3.0.0-beta.1` and later `RSG` is [removed](https://github.com/RSG-Group/rsg-components/pull/14) from the components so you have to use only `` instead of `RSG`
+
 ## Props: ##
 
 | Props | Input type | Example |
