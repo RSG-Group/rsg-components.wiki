@@ -9,6 +9,7 @@
 5. [Transition](https://github.com/RSG-Group/rsg-components/wiki/Transition)
 6. [ProgressBar](https://github.com/RSG-Group/rsg-components/wiki/ProgressBar)
 7. [Checkbox](https://github.com/RSG-Group/rsg-components/wiki/Checkbox)
+8. [Clock](https://github.com/RSG-Group/rsg-components/wiki/Clock)
 
 ___
 Enjoy!
