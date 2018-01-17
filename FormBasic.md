@@ -1,11 +1,6 @@
-You must import ``` RSGFormBasic ``` from _rsg-components_ <br>
-```
-import { RSGFormBasic }   from 'rsg-components';
-```
-***
-Default look of RSGFormBasic:
+> `RSGFormBasic` is deprecated in version `3.0.0`
 
-> This example is an image:
+FormBasic by default looks like this:
 
 ![https://github.com/Devs123/rsg-components/blob/master/images/RSGFormDefault.png](https://github.com/Devs123/rsg-components/blob/master/images/RSGFormDefault.png)
 
