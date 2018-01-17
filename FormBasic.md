@@ -4,33 +4,27 @@ FormBasic by default looks like this:
 
 ![https://github.com/Devs123/rsg-components/blob/master/images/RSGFormDefault.png](https://github.com/Devs123/rsg-components/blob/master/images/RSGFormDefault.png)
 
-_With just: `<RSGFormBasic></RSGFormBasic>`. Example:_
+You can use basic login form with the following code:
 
 ```
 import React                  from 'react';
 import ReactDOM               from 'react-dom';
 import { RSGFormBasic }       from 'rsg-components';
 
-export class MainComponent extends React.Component {
-  render(){
-    return(
-      <div>
-        <RSGFormBasic></RSGFormBasic>
-      </div>
-    )
-  }
-}
-
 var app = document.getElementById('app');
-ReactDOM.render(<MainComponent />, app);
+ReactDOM.render(
+  <div>
+    <RSGFormBasic></RSGFormBasic>
+  </div>,
+  app
+);
 ```
-***
-**Props: _all (standard react) form props (and styles)_**
-***
-_action_ **prop example:** <br>
+
+With `RSGFormBasic` you can send the information to the server side of your web application<br>
 ```
 <RSGFormBasic action={'test'}></RSGFormBasic>
 ```
-After fill the inputs and click "SUBMIT" you will be requested: <br>
-![https://github.com/Devs123/rsg-components/blob/master/images/FormURL.png](https://github.com/Devs123/rsg-components/blob/master/images/FormURL.png) <br>
-> We fill the inputs: user with "user" and password with "password"
+
+![https://github.com/Devs123/rsg-components/blob/master/images/FormURL.png](https://github.com/Devs123/rsg-components/blob/master/images/FormURL.png)
+
+> This method is insecure and outdated, that's why we deprecated it.
