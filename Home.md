@@ -11,7 +11,7 @@
 7. [Checkbox](https://github.com/RSG-Group/rsg-components/wiki/Checkbox)
 8. [Clock](https://github.com/RSG-Group/rsg-components/wiki/Clock)
 
-_Planned components:_
+_[Planned](https://github.com/RSG-Group/rsg-components/projects/2) components:_
 * Input
 * Paper
 * Card
