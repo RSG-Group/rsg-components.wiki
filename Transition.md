@@ -1,3 +1,5 @@
+> Warning: This component is deprecated in version `3.0.0`!
+
 `RSGTransition` is "style" function. With it you can set transition of every element. <br>
 You must import the function from `rsg-components`;
 ```
