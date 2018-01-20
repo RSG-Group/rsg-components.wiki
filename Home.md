@@ -5,11 +5,16 @@
 1. [Button](https://github.com/RSG-Group/rsg-components/wiki/Button)
 2. [Box](https://github.com/RSG-Group/rsg-components/wiki/Box)
 3. [Label](https://github.com/RSG-Group/rsg-components/wiki/Label)
-4. [FormBasic](https://github.com/RSG-Group/rsg-components/wiki/FormBasic)
-5. [Transition](https://github.com/RSG-Group/rsg-components/wiki/Transition)
+4. [FormBasic](https://github.com/RSG-Group/rsg-components/wiki/FormBasic) (deprecated)
+5. [Transition](https://github.com/RSG-Group/rsg-components/wiki/Transition) (deprecated)
 6. [ProgressBar](https://github.com/RSG-Group/rsg-components/wiki/ProgressBar)
 7. [Checkbox](https://github.com/RSG-Group/rsg-components/wiki/Checkbox)
 8. [Clock](https://github.com/RSG-Group/rsg-components/wiki/Clock)
+
+_Planned components:_
+* Input
+* Paper
+* Card
 
 ___
 Enjoy!
