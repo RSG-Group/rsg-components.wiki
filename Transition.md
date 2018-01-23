@@ -21,20 +21,20 @@ That works, because in sources there is type = "" - RSGTransition(style, time, t
 [View source here](https://github.com/Devs123/rsg-components/blob/master/lib/RSGTransition.js#L1)
 -->
 
-## Examples: ##
-__Only time:__
+## Examples:
+
+The arguments of `RSGTransition` are optional, that's why there are few different options for calling the function:
+
 ```
-<RSGButton style={ RSGTransition(null, "6s") }>RSGButton</RSGButton>
-```
-__Style and time:__
-```
-<RSGButton style={ RSGTransition("width", "7s") }>RSGButton</RSGButton>
-```
-__Time and type:__
-```
-<RSGButton style={ RSGTransition(null, "9s", "linear") }>RSGButton</RSGButton>
-```
-__Time, type and style:__
-```
-<RSGButton style={ RSGTransition("background", "5s", "ease-in-out") }>RSGButton</RSGButton>
+// Only time:
+<RSGButton style={RSGTransition(null, "6s")}>RSGButton</RSGButton>
+
+// Style and type
+<RSGButton style={RSGTransition("width", "7s")}>RSGButton</RSGButton>
+
+// Time and type:
+<RSGButton style={RSGTransition(null, "9s", "linear")}>RSGButton</RSGButton>
+
+// Time, type and style:
+<RSGButton style={RSGTransition("background", "5s", "ease-in-out")}>RSGButton</RSGButton>
 ```
