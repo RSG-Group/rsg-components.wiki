@@ -5,7 +5,7 @@ It returns an object with CSS animation styles (`transition`, `transform`, ect.)
 ```
 RSGTransition(style, time, type)
 ```
-You can use the `RSGTransition` function with your components by calling it in the `style` prop, like this
+You can use the `RSGTransition` function with your components by calling it in the `style` prop, like this:
 ```
 <MyComponent style={RSGTransition(style, time, type)}>children</MyComponent>
 ```
