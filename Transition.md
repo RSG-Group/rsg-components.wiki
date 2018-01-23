@@ -1,18 +1,14 @@
-> Warning: This component is deprecated in version `3.0.0`!
+> Warning: This function is deprecated in version `3.0.0`!
 
-`RSGTransition` is "style" function. With it you can set transition of every element. <br>
-You must import the function from `rsg-components`;
-```
-import { RSGButton, RSGTransition } from 'rsg-components';
-```
-*Syntax:*
+`RSGTransition` is function that brings the animations to your ReactJS app
+
+The function returns an object with CSS animation styles (`transition`, `transform`). It's syntax looks like this:
 ```
 RSGTransition(style, time, type)
 ```
 
-___NOTES:___
 > You MUST set time !!!
-***
+
 > If you don't want to set type don't set third argument <br>
 Example: RSGTransition("background", "5s") - without type <br>
 Actually type will be set to ease by default <br>
