@@ -10,9 +10,9 @@
 6. [ProgressBar](https://github.com/RSG-Group/rsg-components/wiki/ProgressBar)
 7. [Checkbox](https://github.com/RSG-Group/rsg-components/wiki/Checkbox)
 8. [Clock](https://github.com/RSG-Group/rsg-components/wiki/Clock)
+9. [Input](https://github.com/RSG-Group/rsg-components/wiki/Input)
 
 _[Planned](https://github.com/RSG-Group/rsg-components/projects/2) components:_
-* Input
 * Paper
 * Card
 
