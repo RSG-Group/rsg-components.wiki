@@ -15,6 +15,7 @@
 _[Planned](https://github.com/RSG-Group/rsg-components/projects/2) components:_
 * Paper
 * Card
+* Bar
 
 ___
 Enjoy! If you like the project join us: http://rsg-slack.herokuapp.com/
