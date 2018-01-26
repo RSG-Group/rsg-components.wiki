@@ -12,7 +12,6 @@ var app = document.querySelector('#app');
 ReactDOM.render(
   <RSGButton>BUTTON</RSGButton>, app
 )
-
 ```
 
 > In version `3.0.0-beta.1` and later `RSG` is [removed](https://github.com/RSG-Group/rsg-components/pull/14) from the components so you have to use only `Button` instead of `RSGButton`
