@@ -1,4 +1,4 @@
-This component, by default, looks like this: <br />
+This component, by default, looks like these variants: <br />
 
 | Default | Selected | Filled with text |
 |---|---|---|
