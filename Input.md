@@ -1,5 +1,4 @@
-The Input component is styled
-This component, by default, looks like these variants: <br />
+The component, by default, looks like these variants: <br />
 
 | Default | Selected | Filled with text & on focus |
 |---|---|---|
