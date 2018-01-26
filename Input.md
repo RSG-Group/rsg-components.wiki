@@ -21,4 +21,4 @@ ReactDOM.render(
 
 ## Props
 
-The `Input` component allows all React props related to input, so it's fully customizable.
+This component allows all React props related to input, so it's fully customizable.
