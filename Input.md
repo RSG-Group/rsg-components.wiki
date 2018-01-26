@@ -1,1 +1,5 @@
-Input
+This component, by default, looks like this: <br />
+
+| Default | Selected | Filled with text |
+|---|---|---|
+| ![Input](https://imgur.com/xp6KjJl.png) | ![Selected Input](https://imgur.com/rE10xNb.png) | ![Selected Input filled with text ](https://imgur.com/kJEtTA2.png) |
