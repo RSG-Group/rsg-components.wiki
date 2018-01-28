@@ -16,7 +16,7 @@ ReactDOM.render(
 )
 ```
 
-> The Input component will be firstly available after version [`3.0.0-beta.1`](https://github.com/RSG-Group/rsg-components/tree/v3.0.0-beta.1) where `RSG` is [removed](https://github.com/RSG-Group/rsg-components/pull/14) from the components and you have to import just `Clock` instead of `RSGClock`!
+> The Input component will be firstly available after version [`3.0.0-beta.1`](https://github.com/RSG-Group/rsg-components/tree/v3.0.0-beta.1) where `RSG` is [removed](https://github.com/RSG-Group/rsg-components/pull/14) from the components and you have to import just `Input` instead of `RSGInput`!
 
 ## Props
 
