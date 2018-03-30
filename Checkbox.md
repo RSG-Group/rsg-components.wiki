@@ -36,6 +36,6 @@ It only SUPPORTS usage of the `style`, `checked` and `onChange` props which Reac
 ***
 
 `RSGCheckbox` was worked very hard upon to be made as elegant as possible, much more than the other components.  
-Every developer can read a small tutorial and learn how to build his own checkbox styles - [more information here](https://medium.com/@radicho/customized-checkboxes-9190f969b681) (written by @Radi123).
+Every developer can read a small tutorial and learn how to build his own checkbox styles - [more information here](https://medium.com/@radicho/customized-checkboxes-9190f969b681) (written by @radi-cho).
 
 View [codepen](http://codepen.io) source [here](https://codepen.io/radicho/pen/jBJjPb).
