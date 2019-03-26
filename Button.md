@@ -41,7 +41,7 @@ ReactDOM.render(
 | l | *padding: 5px 7px; font-size: 18px* |
 | xl | *padding: 9px 11px; font-size: 20px* |
 | xxl | *padding: 12px 14px; font-size: 25px* |
-| default (without) | *padding: 5px 4px; font-size: 16px* |
+| default | *padding: 5px 4px; font-size: 16px* |
 
 ### Examples: ###
 
@@ -49,13 +49,13 @@ The __"sizes"__ prop:
 ```
 import React            from 'react';
 import ReactDOM         from 'react-dom';
-import { RSGButton }    from 'rsg-components';
+import { Button }    from 'rsg-components';
 
 class MainComponent extends React.Component {
   render(){
     return(
       <div>
-        <RSGButton sizes={`xxl`}>BUTTON</RSGButton>
+        <Button sizes={`xxl`}>BUTTON</Button>
       </div>
     )
   }
@@ -72,13 +72,13 @@ The __background__ prop:
 ```
 import React            from 'react';
 import ReactDOM         from 'react-dom';
-import { RSGButton }    from 'rsg-components';
+import { Button }    from 'rsg-components';
 
 export class MainComponent extends React.Component {
   render(){
     return(
       <div>
-        <RSGButton background={`red`}>BUTTON</RSGButton>
+        <Button background={`red`}>BUTTON</Button>
       </div>
     )
   }
